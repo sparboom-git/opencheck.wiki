@@ -7,7 +7,7 @@
 Ja. Programmet er open source under MIT eller Apache-2.0, også til
 kommerciel brug.
 
-### Kan det erstatte Solibri?
+### Kan det erstatte de kommercielle programmer til modelkontrol?
 
 Ikke endnu, og måske kommer det aldrig til at dække alt. Målet er et
 program til modelkontrol, der klarer de daglige kontroller godt, som kan

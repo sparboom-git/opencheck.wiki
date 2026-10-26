@@ -6,7 +6,7 @@
 
 Yes. It is open source under MIT or Apache-2.0, also for commercial use.
 
-### Is it a replacement for Solibri?
+### Is it a replacement for the commercial model checkers?
 
 Not yet, and it may never cover everything. The aim is a model checker that
 does the everyday checks well, that you can adapt to your own way of working,
