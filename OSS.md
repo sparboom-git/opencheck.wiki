@@ -17,9 +17,13 @@ hver regel virker.
 ### Bliver mine modeller uploadet nogen steder?
 
 Nej. Desktopprogrammet læser filerne på din computer. Browserversionen åbner
-dem i browseren, og de forlader aldrig din maskine. Kun BCF Live sender
-issues (med billede og viewpoint, ikke modellen) til den server, du logger
-ind på, f.eks. Dalux.
+dem i browseren, og de forlader aldrig din maskine. Kun to funktioner, man
+selv slår til, sender noget: BCF Live sender issues (med billede og
+viewpoint, ikke modellen) til den server, du logger ind på, f.eks. Dalux,
+og Claude-forbindelsen lader Claude Desktop læse elementnavne, typer,
+systemer og størrelser for fundene. Se
+[Sikkerhed og fortrolighed](Arkitektur#sikkerhed-og-fortrolighed) for præcis,
+hvad der sendes.
 
 ### Hvilke IFC-versioner virker?
 

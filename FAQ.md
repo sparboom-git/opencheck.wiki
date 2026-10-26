@@ -15,9 +15,13 @@ and where you can see and change how every rule works.
 ### Are my models uploaded anywhere?
 
 No. The desktop program reads the files on your computer. The browser
-version opens them in the browser; they never leave your machine. Only BCF
-Live sends issues (with a picture and viewpoint, not the model) to the server
-you sign in to, such as Dalux.
+version opens them in the browser; they never leave your machine. Only two
+features you switch on yourself send anything: BCF Live sends issues (with
+a picture and viewpoint, not the model) to the server you sign in to, such
+as Dalux, and the Claude connection lets Claude Desktop read element names,
+types, systems and sizes of the findings. See
+[Security and privacy](Architecture#security-and-privacy) for exactly what
+is sent.
 
 ### Which IFC versions work?
 

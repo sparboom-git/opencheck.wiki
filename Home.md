@@ -9,6 +9,7 @@ Open source-program til modelkontrol af IFC-filer.
 | [Getting started](Getting-started) | [Kom i gang](Kom-i-gang) |
 | [How to help](How-to-help) | [Sådan hjælper du](Bidrag) |
 | [FAQ](FAQ) | [Ofte stillede spørgsmål](OSS) |
+| [Architecture, security and privacy](Architecture) | [Arkitektur, sikkerhed og fortrolighed](Arkitektur) |
 
 **Try it now / Prøv det nu:** <https://sparboom-git.github.io/opencheck/>
 

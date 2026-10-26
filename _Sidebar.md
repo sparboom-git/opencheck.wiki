@@ -6,6 +6,7 @@
 - [Getting started](Getting-started)
 - [How to help](How-to-help)
 - [FAQ](FAQ)
+- [Architecture](Architecture)
 
 **Dansk**
 
@@ -13,6 +14,7 @@
 - [Kom i gang](Kom-i-gang)
 - [Sådan hjælper du](Bidrag)
 - [Ofte stillede spørgsmål](OSS)
+- [Arkitektur](Arkitektur)
 
 **Links**
 
