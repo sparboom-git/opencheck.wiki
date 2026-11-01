@@ -40,10 +40,38 @@ Each added ruleset has a card:
 | *Runs on* | *All models*, or only the models you tick |
 | *Level* | Only on information rulesets: the project's LOD level (see below) |
 | *Where to look…* | Only on information rulesets: where each item of information is read from |
+| *Leave out…* | Leave elements out of the check (see below). The number of active rows is shown in brackets |
 | *… rules* | Unfold to see the rules with their severity and a short summary |
 
 There is no remove button on the card. A ruleset is removed in the Ruleset
 Manager, with a warning (see below).
+
+## Leaving elements out (Leave out…)
+
+**Leave out…** on a ruleset card opens a table in which each row leaves
+elements out of the check, for example insulation, a model's furniture or
+elements with a given type name. It is offered on all rulesets except the
+information rulesets.
+
+1. Click **Leave out…** on the card.
+2. Click *Add row*.
+3. Fill in the row from left to right:
+
+| Column | Meaning |
+|---|---|
+| *Model* | The discipline whose models the row applies to, or *Any model* |
+| *Category* | The kind of element, e.g. *Walls*, *Ducts*, *Coverings (insulation, ceilings)*, *All installations*, *Any category*, or *Other IFC class* |
+| *Property* | Optional: *Name*, *Type*, *Material*, *System*, *Tag*, *Description*, *GlobalId*, or a property as *Set.Property*. The properties found in the models can be searched |
+| *Operator* | *contains*, *is*, *is not*, *starts with* or *exists* |
+| *Value* | The text to compare with (not used with *exists*) |
+| *Leaves out* | How many elements with geometry in the loaded models the row leaves out |
+
+The tick box at the start of a row switches the row off without deleting it.
+The bin deletes the row. Run the check again to see the effect.
+
+The same table is shown under each rule in the Ruleset Manager, as *Leave
+out*. The rows are saved with the project and in exported `.toml` files as
+`[[rule.exclude]]`.
 
 ## Running the check
 

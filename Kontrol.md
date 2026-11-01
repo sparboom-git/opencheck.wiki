@@ -40,10 +40,38 @@ Hvert tilføjet regelsæt har et kort:
 | *Runs on* | *All models* eller kun de modeller, der sættes flueben ved |
 | *Level* | Kun på informationsregelsæt: projektets LOD-niveau (se nedenfor) |
 | *Where to look…* | Kun på informationsregelsæt: hvor hver oplysning læses fra |
+| *Leave out…* | Udelad elementer af kontrollen (se nedenfor). Antallet af aktive rækker står i parentes |
 | *… rules* | Fold ud for at se reglerne med alvorlighed og en kort beskrivelse |
 
 Der er ingen knap til at fjerne regelsættet på kortet. Et regelsæt fjernes i
 Ruleset Manager med en advarsel (se nedenfor).
+
+## Udelad elementer (Leave out…)
+
+**Leave out…** på et regelsæts kort åbner en tabel, hvor hver række udelader
+elementer af kontrollen, f.eks. isolering, møbler i en model eller elementer
+med et bestemt typenavn. Knappen findes på alle regelsæt undtagen
+informationsregelsættene.
+
+1. Klik på **Leave out…** på kortet.
+2. Klik på *Add row*.
+3. Udfyld rækken fra venstre mod højre:
+
+| Kolonne | Betydning |
+|---|---|
+| *Model* | Det fag, hvis modeller rækken gælder for, eller *Any model* |
+| *Category* | Slags element, f.eks. *Walls*, *Ducts*, *Coverings (insulation, ceilings)*, *All installations*, *Any category* eller *Other IFC class* |
+| *Property* | Valgfri: *Name*, *Type*, *Material*, *System*, *Tag*, *Description*, *GlobalId* eller en egenskab som *Set.Property*. Der kan søges i de egenskaber, der findes i modellerne |
+| *Operator* | *contains*, *is*, *is not*, *starts with* eller *exists* |
+| *Value* | Den tekst, der sammenlignes med (bruges ikke med *exists*) |
+| *Leaves out* | Hvor mange elementer med geometri i de indlæste modeller rækken udelader |
+
+Afkrydsningsfeltet forrest i rækken slår rækken fra uden at slette den.
+Skraldespanden sletter rækken. Kør kontrollen igen for at se virkningen.
+
+Den samme tabel vises under hver regel i Ruleset Manager som *Leave out*.
+Rækkerne gemmes i projektet og i eksporterede `.toml`-filer som
+`[[rule.exclude]]`.
 
 ## Kør kontrollen
 
