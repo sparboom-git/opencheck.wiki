@@ -169,6 +169,21 @@ eller i bunker (f.eks. *Noise, 90 % sure or more*). *Approve as* en anden
 kategori lærer Claude op: rettelsen gemmes som eksempel i projektet og
 læses før næste gennemgang.
 
+### Projektets triageregler
+
+Et nyt projekt har hverken regler eller eksempler. *Triage rules* under
+fanen *Pre-sort* åbner dem:
+
+- **Rules**: projektets egne regler med almindelige ord, én pr. linje,
+  f.eks. *"Isolering mod rør i skakte er altid C1"* eller *"Sprinklerrør
+  gennem bjælker er C3"*.
+- **Corrected suggestions**: de eksempler, der er gemt, når man har
+  godkendt et forslag som en anden kategori, med Claudes begrundelse. Fjern
+  dem, der ikke skal følges.
+
+Claude læser begge dele (`triage_rules`) før hver gennemgang. De gemmes i
+projektet, så hvert projekt har sine egne.
+
 ### Oprettelse af issues
 
 Med *Let Claude make issues* slået til kan man f.eks. spørge: *"Lav issues

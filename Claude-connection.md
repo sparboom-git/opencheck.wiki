@@ -164,6 +164,21 @@ or in bulk (e.g. *Noise, 90 % sure or more*). *Approve as* another category
 teaches Claude: the correction is kept as an example in the project and
 read before the next review.
 
+### The project's triage rules
+
+A new project has no rules and no examples. *Triage rules* on the *Pre-sort*
+tab opens them:
+
+- **Rules**: the project's own rules in plain words, one per line, e.g.
+  *"Insulation against pipes in shafts is always C1"* or *"Sprinkler pipes
+  through beams are C3"*.
+- **Corrected suggestions**: the examples kept when you approved a
+  suggestion as another category, with Claude's reason. Remove those that
+  should not be followed.
+
+Claude reads both (`triage_rules`) before every review. They are saved in
+the project, so each project has its own.
+
 ### Making issues
 
 With *Let Claude make issues* on, ask for example: *"Lav issues af
