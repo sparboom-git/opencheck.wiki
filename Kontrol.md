@@ -161,9 +161,8 @@ suggestion*, *Suggested noise*, *Suggested C1* osv. Derefter:
 - *Dismiss* fjerner et forslag.
 
 Forslag kan også komme fra Claude Desktop via *File → Claude connection…*.
-Claude foreslår kun, brugeren godkender. Se
-[claude-triage.md](https://github.com/sparboom-git/opencheck/blob/main/docs/claude-triage.md)
-(på engelsk).
+Claude foreslår, brugeren godkender. Se
+[Claude-forbindelse](Claude-forbindelse).
 
 ## Ruleset Manager
 

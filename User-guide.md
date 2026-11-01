@@ -20,7 +20,8 @@ OpenCheck has a **File** menu and four tabs at the top of the window:
 | **Visual Check** | Checks that colour the model: alignment, dimensions, drain fall, storeys, rooms, levels | [Visual Check](Visual-Check) and [Documented checks](Documented-checks) |
 | **Report** | The written report with revisions, exported as PDF or Word | [Reports](Reports) |
 | **File → Autorun…** | Scheduled checks without opening the app, with a dashboard | [Autorun and dashboard](Autorun-and-dashboard) |
-| **File → Settings…** and the project file | Excel and Word templates, theme, the `.opencheck` file | [Settings and project files](Settings-and-project-files) |
+| **File → Settings…** and the project file | Your initials, Excel and Word templates, theme, the `.opencheck` file | [Settings and project files](Settings-and-project-files) |
+| **File → Claude connection…** | Let Claude Desktop sort findings and make issues in the open project | [Claude connection](Claude-connection) |
 
 The 3D view is shared by all tabs except Report. Its toolbar, navigation and
 keyboard shortcuts are described on [Models and the 3D view](Models-and-3D-view).

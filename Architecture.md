@@ -164,7 +164,7 @@ two that run unattended:
 |---|---|---|
 | Project | the `.opencheck` file you save | IFC files as imported, rulesets, IDS files, decisions, suggested categories, the triage file, issues with viewpoints, the working area, visual checks, the autorun configuration and the view state. No sign-ins |
 | Ruleset library | `%APPDATA%\OpenCheck\rulesets\` | Your own rulesets as TOML, shared by all projects |
-| App settings | `%APPDATA%\OpenCheck\settings.json` | The theme and whether dialogs open in windows of their own |
+| App settings | `%APPDATA%\OpenCheck\settings.json` | Your initials, the theme and whether dialogs open in windows of their own |
 | Window state | eframe's own folder under `%APPDATA%` | Window size and position, and whether the welcome note is turned off |
 | BCF Live sign-ins | `%APPDATA%\OpenCheck\bcf-servers.json` | Server addresses, client id and secret, access and refresh tokens, in clear text |
 | BCF Live log | `%APPDATA%\OpenCheck\bcf-log.txt` | Every request to the BCF server and its answer (up to 4 000 characters each), without tokens; starts over at 1 MB |
@@ -233,18 +233,22 @@ and nothing else:
 
 - The app opens a TCP socket on `127.0.0.1` (never on a network interface)
   with a random 128-bit key, and writes port and key to `claude-link.json`.
-  A process on the same computer that knows the key can call eight tools:
-  read the project's models, findings, groups and elements, and *rate*
-  findings. It cannot approve anything, create issues, change models or
-  rulesets, or read files.
+  A process on the same computer that knows the key can call the tools
+  listed on [Claude connection](Claude-connection): read the project's
+  models, findings, groups, elements and issues, take pictures of the 3D
+  view, *rate* findings, and make issues if *Let Claude make issues* is on.
+  It cannot approve anything, decide on findings, change or delete issues,
+  change models or rulesets, or read files.
 - Claude Desktop starts `opencheck mcp`, which relays Claude's tool calls to
   that socket. What Claude reads is sent by Claude Desktop to Anthropic:
-  element names, IFC classes, types, systems, storeys, sizes, clash depths
-  and the rule names, and property sets only if *Share element properties*
-  is on. Geometry, the IFC files and the project file never leave the
-  computer, and Claude never sees a picture of the model.
+  element names, IFC classes, types, systems, storeys, sizes, clash
+  depths, coordinates, the rule names, the pictures of the 3D view Claude
+  asks for, and property sets only if *Share element properties* is on.
+  The geometry, the IFC files and the project file never leave the
+  computer.
 - Approval stays with you: suggestions show up in the Check tab and become
-  decisions or issues only when you approve them. Check that your company's
+  decisions or issues only when you approve them. Issues Claude makes are
+  marked *Issued by: Claude* and can be filtered out and removed. Check that your company's
   rules and the project allow the element data to be sent before using it.
 
 ### Things that run without the app

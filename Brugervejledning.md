@@ -21,7 +21,8 @@ OpenCheck har menuen **File** og fire faner øverst i vinduet:
 | **Visual Check** | Kontroller, der farver modellen: flugt, dimensioner, fald, etager, rum, koter | [Visuel kontrol](Visuel-kontrol) og [Dokumenterede kontroller](Dokumenterede-kontroller) |
 | **Report** | Den skriftlige rapport med revisioner, eksporteret som PDF eller Word | [Rapporter](Rapporter) |
 | **File → Autorun…** | Planlagte kontroller uden at åbne programmet, med dashboard | [Autorun og dashboard](Autorun-og-dashboard) |
-| **File → Settings…** og projektfilen | Excel- og Word-skabeloner, tema, `.opencheck`-filen | [Indstillinger og projektfiler](Indstillinger-og-projektfiler) |
+| **File → Settings…** og projektfilen | Ens initialer, Excel- og Word-skabeloner, tema, `.opencheck`-filen | [Indstillinger og projektfiler](Indstillinger-og-projektfiler) |
+| **File → Claude connection…** | Lad Claude Desktop sortere fund og oprette issues i det åbne projekt | [Claude-forbindelse](Claude-forbindelse) |
 
 3D-visningen er fælles for alle faner undtagen Report. Værktøjslinjen,
 navigationen og tastaturgenvejene er beskrevet under

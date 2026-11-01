@@ -161,8 +161,8 @@ with *With a suggestion*, *Suggested noise*, *Suggested C1* and so on. Then:
 - *Dismiss* removes a suggestion.
 
 Suggestions can also come from Claude Desktop through *File → Claude
-connection…*. Claude only suggests; you approve. See
-[claude-triage.md](https://github.com/sparboom-git/opencheck/blob/main/docs/claude-triage.md).
+connection…*. Claude suggests; you approve. See
+[Claude connection](Claude-connection).
 
 ## Ruleset Manager
 

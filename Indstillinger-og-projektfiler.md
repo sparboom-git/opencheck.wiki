@@ -28,6 +28,14 @@ Browserversionen bruger altid standardskabelonerne.
 Sådan laves skabelonerne: [Issues og BCF](Issues-og-BCF#excel-skabelonen)
 og [Rapporter](Rapporter#word-skabelonen).
 
+## Ens initialer
+
+*File → Settings… → You → Initials* skrives som *Issued by* på de issues, man
+opretter. Indtil man skriver sine egne, bruger OpenCheck ens
+Windows-brugernavn med store bogstaver, når det er 1–5 bogstaver eller cifre
+(f.eks. `DSP`). Initialerne gemmes i programindstillingerne, ikke i
+projektet.
+
 ## Andre indstillinger i menuen File
 
 | Menupunkt | Betydning |
@@ -35,7 +43,7 @@ og [Rapporter](Rapporter#word-skabelonen).
 | *Project information level* | LOD-niveauet for informationskontrollerne for hele projektet. Gemmes i projektet |
 | *Theme* | *Light (Grafit)* eller *Dark*. 3D-visningen beholder sin baggrund i begge |
 | *Autorun…* | Se [Autorun og dashboard](Autorun-og-dashboard) |
-| *Claude connection…* | Lad Claude Desktop foreslå kategorier for fundene. Slået fra som standard. Se [claude-triage.md](https://github.com/sparboom-git/opencheck/blob/main/docs/claude-triage.md) (på engelsk) |
+| *Claude connection…* | Lad Claude Desktop sortere fund og, hvis det er tilladt, oprette issues. Slået fra som standard. Se [Claude-forbindelse](Claude-forbindelse) |
 
 ## Dialoger
 

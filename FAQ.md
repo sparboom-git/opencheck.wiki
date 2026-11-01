@@ -18,8 +18,9 @@ No. The desktop program reads the files on your computer. The browser
 version opens them in the browser; they never leave your machine. Only two
 features you switch on yourself send anything: BCF Live sends issues (with
 a picture and viewpoint, not the model) to the server you sign in to, such
-as Dalux, and the Claude connection lets Claude Desktop read element names,
-types, systems and sizes of the findings. See
+as Dalux, and the [Claude connection](Claude-connection) lets Claude
+Desktop read element names, types, systems, sizes and coordinates of the
+findings, and pictures of them. See
 [Security and privacy](Architecture#security-and-privacy) for exactly what
 is sent.
 

@@ -31,6 +31,13 @@ Issuet gemmer viewpointet, som det er, da issuet oprettes: kamera, snitplan,
 skjulte elementer og om resten af modellen var gennemsigtig. Hvert objekt
 beholder sit IFC GlobalId og sit Revit Element ID.
 
+Hvert issue viser, hvem der har oprettet det, under **Issued by** i
+detaljerne: ens initialer (*File → Settings… → You*, som standard ens
+Windows-brugernavn med store bogstaver, når det er kort, f.eks. `DSP`) eller
+*Claude* for issues, Claude har oprettet gennem
+[Claude-forbindelsen](Claude-forbindelse), med et ✦ i listen. Issues fra før
+version 0.3.1 viser `–`.
+
 ## Arbejd med issues
 
 Klik på et issue i listen for at åbne det. Ud over felterne ovenfor vises:
@@ -39,8 +46,15 @@ Klik på et issue i listen for at åbne det. Ud over felterne ovenfor vises:
   det ud af issuet.
 - **Components**: elementerne med Revit ID og IFC GlobalId.
 - *Update view*: gem det, der vises på skærmen nu, som issuets visning.
+- **Issued by**: hvem der har oprettet issuet, og hvornår.
 - *Remove*: slet issuet.
 - *Comments on the server*: hent og skriv kommentarer med BCF Live.
+
+**Filter** øverst til højre under fanen Issues viser kun de issues, én
+person (eller Claude) har oprettet, eller som er oprettet på én bestemt dag,
+med antallet ud for hvert valg. *Showing x of y issues* over listen viser,
+at et filter er slået til, og *Show all* slår det fra. Med et filter slået
+til eksporterer *Export* uden afkrydsede issues de viste issues.
 
 Issues lægges sammen ved at sætte flueben ved to eller flere og klikke på
 *Merge into one issue*. Det første afkrydsede issue beholder sin titel, og

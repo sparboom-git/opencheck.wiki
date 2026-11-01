@@ -31,6 +31,12 @@ The issue keeps the viewpoint at the time it is made: camera, section plane,
 hidden elements and whether the rest of the model was ghosted. Each object
 keeps its IFC GlobalId and its Revit Element ID.
 
+Every issue notes who made it, under **Issued by** in its detail: your
+initials (*File → Settings… → You*; by default your Windows user name in
+capitals when it is short, e.g. `DSP`), or *Claude* for issues Claude made
+through the [Claude connection](Claude-connection), with a ✦ in the list.
+Issues from before version 0.3.1 show `–`.
+
 ## Working with issues
 
 Click an issue in the list to open it. Besides the fields above it shows:
@@ -39,8 +45,15 @@ Click an issue in the list to open it. Besides the fields above it shows:
   out of the issue.
 - **Components**: the elements with Revit ID and IFC GlobalId.
 - *Update view*: save what is on screen now as the issue's view.
+- **Issued by**: who made the issue, and when.
 - *Remove*: delete the issue.
 - *Comments on the server*: with BCF Live, load and post comments.
+
+**Filter** at the top right of the Issues tab shows only the issues made by
+one person (or by Claude), or on one day, with the count next to each.
+*Showing x of y issues* above the list says a filter is on; *Show all* turns
+it off. With a filter on, *Export* without ticked issues exports the issues
+shown.
 
 To merge issues: tick two or more and click *Merge into one issue*. The
 first ticked issue keeps its title; findings and components are combined.

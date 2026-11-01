@@ -28,6 +28,13 @@ In the browser version the standard templates are always used.
 How to make the templates: [Issues and BCF](Issues-and-BCF#the-excel-template)
 and [Reports](Reports#the-word-template).
 
+## Your initials
+
+*File → Settings… → You → Initials* are written as *Issued by* on the issues
+you make. Until you write your own, OpenCheck uses your Windows user name in
+capitals when it is 1–5 letters or digits (e.g. `DSP`). The initials are
+kept with the app settings, not in the project.
+
 ## Other settings in the File menu
 
 | Menu item | Meaning |
@@ -35,7 +42,7 @@ and [Reports](Reports#the-word-template).
 | *Project information level* | The LOD level of the information checks, for the whole project. Saved in the project |
 | *Theme* | *Light (Grafit)* or *Dark*. The 3D view keeps its background in both |
 | *Autorun…* | See [Autorun and dashboard](Autorun-and-dashboard) |
-| *Claude connection…* | Let Claude Desktop suggest categories for findings. Off by default. See [claude-triage.md](https://github.com/sparboom-git/opencheck/blob/main/docs/claude-triage.md) |
+| *Claude connection…* | Let Claude Desktop sort findings and, if allowed, make issues. Off by default. See [Claude connection](Claude-connection) |
 
 ## Dialogs
 

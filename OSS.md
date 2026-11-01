@@ -20,8 +20,9 @@ Nej. Desktopprogrammet læser filerne på din computer. Browserversionen åbner
 dem i browseren, og de forlader aldrig din maskine. Kun to funktioner, man
 selv slår til, sender noget: BCF Live sender issues (med billede og
 viewpoint, ikke modellen) til den server, du logger ind på, f.eks. Dalux,
-og Claude-forbindelsen lader Claude Desktop læse elementnavne, typer,
-systemer og størrelser for fundene. Se
+og [Claude-forbindelsen](Claude-forbindelse) lader Claude Desktop læse
+elementnavne, typer, systemer, størrelser og koordinater for fundene og
+billeder af dem. Se
 [Sikkerhed og fortrolighed](Arkitektur#sikkerhed-og-fortrolighed) for præcis,
 hvad der sendes.
 

@@ -170,7 +170,7 @@ to, der kører uden opsyn:
 |---|---|---|
 | Projekt | den `.opencheck`-fil man gemmer | IFC-filerne som importeret, regelsæt, IDS-filer, beslutninger, foreslåede kategorier, triagefilen, issues med viewpoints, arbejdsområdet, visuelle kontroller, autorun-opsætningen og visningens tilstand. Ingen logins |
 | Regelsætbibliotek | `%APPDATA%\OpenCheck\rulesets\` | Egne regelsæt som TOML, fælles for alle projekter |
-| Programindstillinger | `%APPDATA%\OpenCheck\settings.json` | Tema, og om dialoger åbner i egne vinduer |
+| Programindstillinger | `%APPDATA%\OpenCheck\settings.json` | Ens initialer, tema, og om dialoger åbner i egne vinduer |
 | Vinduestilstand | eframes egen mappe under `%APPDATA%` | Vinduets størrelse og placering, og om velkomstnoten er slået fra |
 | BCF Live-logins | `%APPDATA%\OpenCheck\bcf-servers.json` | Serveradresser, client id og secret, access- og refresh-tokens, i klartekst |
 | BCF Live-log | `%APPDATA%\OpenCheck\bcf-log.txt` | Hver forespørgsel til BCF-serveren og dens svar (op til 4.000 tegn hver), uden tokens; begynder forfra ved 1 MB |
@@ -242,18 +242,22 @@ og intet andet:
 - Programmet åbner en TCP-socket på `127.0.0.1` (aldrig på et
   netværkskort) med en tilfældig 128-bit nøgle og skriver port og nøgle i
   `claude-link.json`. En proces på samme computer, der kender nøglen, kan
-  kalde otte værktøjer: læse projektets modeller, fund, grupper og
-  elementer, og *vurdere* fund. Den kan ikke godkende noget, oprette
-  issues, ændre modeller eller regelsæt eller læse filer.
+  kalde de værktøjer, der står på [Claude-forbindelse](Claude-forbindelse):
+  læse projektets modeller, fund, grupper, elementer og issues, tage
+  billeder af 3D-visningen, *vurdere* fund og oprette issues, hvis *Let
+  Claude make issues* er slået til. Den kan ikke godkende noget, træffe
+  beslutninger om fund, ændre eller slette issues, ændre modeller eller
+  regelsæt eller læse filer.
 - Claude Desktop starter `opencheck mcp`, som sender Claudes værktøjskald
   videre til den socket. Det, Claude læser, sendes af Claude Desktop til
   Anthropic: elementnavne, IFC-klasser, typer, systemer, etager,
-  størrelser, kollisionsdybder og regelnavne, og egenskabssæt kun hvis
-  *Share element properties* er slået til. Geometri, IFC-filerne og
-  projektfilen forlader aldrig computeren, og Claude ser aldrig et billede
-  af modellen.
+  størrelser, kollisionsdybder, koordinater, regelnavne, de billeder af
+  3D-visningen, Claude beder om, og egenskabssæt kun hvis *Share element
+  properties* er slået til. Geometrien, IFC-filerne og projektfilen
+  forlader aldrig computeren.
 - Godkendelsen bliver hos en selv: forslagene vises i Check-fanen og bliver
-  først til beslutninger eller issues, når man godkender dem. Det bør
+  først til beslutninger eller issues, når man godkender dem. Issues, Claude
+  opretter, er mærket *Issued by: Claude* og kan filtreres frem og fjernes. Det bør
   afklares, at firmaets regler og projektet tillader, at elementdata
   sendes, før funktionen bruges.
 
