@@ -23,7 +23,7 @@ protected your PC" the first time. Click **More info** and then **Run anyway**.
 ## 2. Load your models
 
 Drop the IFC files on the window, or use *File → Add IFC models*. Each file
-becomes its own model. The discipline (ARK, KON, VEN, …) is guessed from the
+becomes its own model. The discipline (ARC, STR, VEN, …) is guessed from the
 file name; change it on the model card if the guess is wrong.
 
 No models at hand? The buildingSMART sample models are a good start:
@@ -53,7 +53,7 @@ changed.
 
 ## 5. Run a check
 
-1. Open the **Checking** tab.
+1. Open the **Check** tab.
 2. Click **+ Add** and pick a ruleset, for example *Clash: between
    disciplines* or *Information: LOD DK*.
 3. Click **Run check**.
@@ -68,15 +68,21 @@ language model, use *+ Add → Download ruleset guide for AI*.
 ## 6. Make issues and share them
 
 Tick findings and choose **Add to issues**. Set the criticality (C1-C3), the
-responsible disciplines and who it is assigned to. In the Issues tab,
-*Export* writes a BCF file or an illustrated report, and BCF Live sends the
-issues to Dalux.
+responsible disciplines and who it is assigned to. In the Issues tab (in the
+right panel of the Check tab), *Export* writes a BCF file or an Excel
+workbook, and BCF Live sends the issues to Dalux. The illustrated report is
+made in the Report tab.
 
 ## 7. Save the project
 
 *File → Save* writes one `.opencheck` file with the IFC files, rulesets,
 decisions and issues. Send it to a colleague and they see exactly what you
 see.
+
+## Next steps
+
+The [User guide](User-guide) describes each part of the program and how to
+set it up.
 
 ## Something did not work?
 

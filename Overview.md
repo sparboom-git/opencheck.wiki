@@ -17,6 +17,7 @@ built by people who do model checking themselves.
 |---|---|
 | Try OpenCheck right now, without installing anything | [Browser version](https://sparboom-git.github.io/opencheck/) |
 | Install it and run my first check | [[Getting started]] |
+| Learn how each part works and how to set it up | [User guide](User-guide) |
 | Help build it, with or without code | [[How to help]] |
 | Find answers to common questions | [[FAQ]] |
 | See what is planned | [Roadmap](https://github.com/sparboom-git/opencheck/blob/main/docs/ROADMAP.md) |
@@ -38,7 +39,8 @@ built by people who do model checking themselves.
 - **Autorun**: scheduled checks without opening the app, with a history and a
   dashboard of new and solved findings.
 
-The [README](https://github.com/sparboom-git/opencheck#readme) describes every
+The [User guide](User-guide) describes how to use and set up each part, and
+the [README](https://github.com/sparboom-git/opencheck#readme) describes every
 feature in detail.
 
 ## Status

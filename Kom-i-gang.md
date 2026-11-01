@@ -26,7 +26,7 @@ Programmet er endnu ikke kodesigneret. Windows SmartScreen kan derfor vise
 ## 2. Indlæs modellerne
 
 Træk IFC-filerne ind i vinduet, eller brug *File → Add IFC models*. Hver fil
-bliver sin egen model. Faget (ARK, KON, VEN osv.) bliver gættet ud fra
+bliver sin egen model. Faget (ARC, STR, VEN osv.) bliver gættet ud fra
 filnavnet og kan ændres på modellens kort, hvis gættet er forkert.
 
 Har du ikke selv nogen modeller? buildingSMART's eksempelmodeller er et godt
@@ -56,7 +56,7 @@ igen. IFC-filerne bliver ikke ændret.
 
 ## 5. Kør en kontrol
 
-1. Åbn fanen **Checking**.
+1. Åbn fanen **Check**.
 2. Klik på **+ Add**, og vælg et regelsæt, f.eks. *Clash: between
    disciplines* eller *Information: LOD DK*.
 3. Klik på **Run check**.
@@ -71,15 +71,21 @@ regelsæt, hentes vejledningen under *+ Add → Download ruleset guide for AI*.
 ## 6. Lav issues og del dem
 
 Sæt flueben ved fundene, og vælg **Add to issues**. Angiv kritikalitet
-(C1-C3), ansvarlige fag og hvem issuet er tildelt. Under fanen Issues kan
-*Export* lave en BCF-fil eller en illustreret rapport, og BCF Live sender
-issues direkte til Dalux.
+(C1-C3), ansvarlige fag og hvem issuet er tildelt. Under fanen Issues (i
+panelet til højre under fanen Check) kan *Export* lave en BCF-fil eller en
+Excel-projektmappe, og BCF Live sender issues direkte til Dalux. Den
+illustrerede rapport laves under fanen Report.
 
 ## 7. Gem projektet
 
 *File → Save* gemmer én `.opencheck`-fil med IFC-filerne, regelsættene,
 beslutningerne og issues. Send filen til en kollega, så ser vedkommende
 præcis det samme som dig.
+
+## Næste skridt
+
+[Brugervejledningen](Brugervejledning) beskriver hver del af programmet, og
+hvordan den sættes op.
 
 ## Virkede noget ikke?
 

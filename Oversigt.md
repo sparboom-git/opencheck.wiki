@@ -17,6 +17,7 @@ det, bygget af folk, der selv laver modelkontrol.
 |---|---|
 | Prøve OpenCheck med det samme, uden at installere noget | [Browserversionen](https://sparboom-git.github.io/opencheck/) |
 | Installere det og køre min første kontrol | [Kom i gang](Kom-i-gang) |
+| Lære, hvordan de enkelte dele virker og sættes op | [Brugervejledning](Brugervejledning) |
 | Hjælpe med at bygge det, med eller uden kode | [Sådan hjælper du](Bidrag) |
 | Finde svar på de typiske spørgsmål | [Ofte stillede spørgsmål](OSS) |
 | Se hvad der er planlagt | [Roadmap](https://github.com/sparboom-git/opencheck/blob/main/docs/ROADMAP.md) (på engelsk) |
@@ -36,7 +37,8 @@ det, bygget af folk, der selv laver modelkontrol.
 - **Autorun**: Planlagte kontroller uden at åbne programmet, med historik og
   et dashboard over nye og løste fund.
 
-Alle funktioner er beskrevet i
+[Brugervejledningen](Brugervejledning) beskriver, hvordan de enkelte dele
+bruges og sættes op. Alle funktioner er beskrevet i
 [README](https://github.com/sparboom-git/opencheck#readme) (på engelsk).
 
 ## Status
