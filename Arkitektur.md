@@ -175,6 +175,7 @@ to, der kører uden opsyn:
 | BCF Live-logins | `%APPDATA%\OpenCheck\bcf-servers.json` | Serveradresser, client id og secret, access- og refresh-tokens, i klartekst |
 | BCF Live-log | `%APPDATA%\OpenCheck\bcf-log.txt` | Hver forespørgsel til BCF-serveren og dens svar (op til 4.000 tegn hver), uden tokens; begynder forfra ved 1 MB |
 | Claude-forbindelse | `%APPDATA%\OpenCheck\claude-link.json` | Port og nøgle til den lokale forbindelse, kun mens den er slået til |
+| Billeder til Claude | `<projekt> pictures`, en mappe ved siden af projektfilen | PNG-billederne af fund og af 3D-visningen, som Claude har bedt om; laves kun på forespørgsel og ryddes ikke op af OpenCheck |
 | Autorun | den outputmappe man vælger | `autorun.json`, `autorun.bat`, `state.json`, låsefilen, kørselshistorikken, dashboardet og loggen |
 | Browserudgaven | browserens lager for siden | Kun om velkomstnoten er slået fra. Intet andet gemmes mellem besøg |
 
@@ -266,8 +267,10 @@ og intet andet:
 - **Autorun** kører `opencheck.exe autorun` lokalt efter en tidsplan. Den
   læser IFC-filerne fra stierne i `autorun.json` (typisk et netværksdrev)
   og skriver kun til outputmappen. Den laver ingen netværksforbindelse.
-  Den planlagte opgave kører `autorun.bat` fra den mappe, så mappen bør kun
-  kunne skrives af personer, der må køre kommandoer på den maskine.
+  Den planlagte opgave starter `opencheck.exe` direkte med
+  konfigurationsfilen som argument; `autorun.bat` i outputmappen er kun til
+  at køre den i hånden. Hold alligevel outputmappen skrivbar kun for
+  personer, der må ændre hvad opgaven kontrollerer.
 
 ### Input fra andre
 

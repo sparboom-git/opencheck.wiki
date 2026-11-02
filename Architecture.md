@@ -169,6 +169,7 @@ two that run unattended:
 | BCF Live sign-ins | `%APPDATA%\OpenCheck\bcf-servers.json` | Server addresses, client id and secret, access and refresh tokens, in clear text |
 | BCF Live log | `%APPDATA%\OpenCheck\bcf-log.txt` | Every request to the BCF server and its answer (up to 4 000 characters each), without tokens; starts over at 1 MB |
 | Claude connection | `%APPDATA%\OpenCheck\claude-link.json` | Port and key of the local connection, only while it is switched on |
+| Pictures for Claude | `<project> pictures`, a folder next to the project file | The PNG pictures of findings and of the 3D view Claude asked for; made only on request, never cleaned up by OpenCheck |
 | Autorun | the output folder you choose | `autorun.json`, `autorun.bat`, `state.json`, the lock file, the run history, the dashboard and the log |
 | Browser version | the browser's storage for the page | Only whether the welcome note is turned off. Nothing else is kept between visits |
 
@@ -256,9 +257,10 @@ and nothing else:
 - **Autorun** runs `opencheck.exe autorun` locally, on a schedule. It reads
   the IFC files from the paths in `autorun.json` (typically a network
   share), and writes only to the output folder. It makes no network
-  connection. The scheduled task runs `autorun.bat` from that folder, so the
-  folder should only be writable by people who may run commands on that
-  machine.
+  connection. The scheduled task starts `opencheck.exe` directly with the
+  configuration file as its argument; `autorun.bat` in the output folder is
+  only for running it by hand. Still, keep the output folder writable only
+  by people who may change what the task checks.
 
 ### Inputs from others
 
