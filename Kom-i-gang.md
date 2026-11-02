@@ -60,8 +60,8 @@ igen. IFC-filerne bliver ikke ændret.
 2. Klik på **+ Add**, og vælg et regelsæt, f.eks. *Clash: between
    disciplines* eller *Information: LOD DK*.
 3. Klik på **Run check**.
-4. Klik på et fund i resultaterne. De to elementer bliver vist i orange og
-   blå, og resten af modellen bliver gennemsigtig.
+4. Klik på et fund i resultaterne. De to elementer bliver vist i deres
+   modellers farver, og resten af modellen bliver gennemsigtig.
 5. Vælg **Accept** for rigtige problemer og **Reject** for resten.
    Beslutningerne bliver gemt mellem kørslerne.
 

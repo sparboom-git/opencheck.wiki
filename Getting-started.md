@@ -57,7 +57,7 @@ changed.
 2. Click **+ Add** and pick a ruleset, for example *Clash: between
    disciplines* or *Information: LOD DK*.
 3. Click **Run check**.
-4. Click a finding in the results: its two elements turn orange and blue and
+4. Click a finding in the results: its two elements are shown in their models' colours and
    the rest of the model is ghosted.
 5. **Accept** real problems, **Reject** the rest. Decisions are kept between
    runs.

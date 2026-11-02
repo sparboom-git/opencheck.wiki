@@ -114,7 +114,7 @@ in plain words.
 
 | Tool | What Claude gets |
 |---|---|
-| `finding_pictures` | Pictures of up to 12 findings. OpenCheck turns the 3D view to each in turn, as for a BCF export, and puts your view back afterwards. The first element is orange, the second blue. At an angle, as a plan from the top, or from one side |
+| `finding_pictures` | Pictures of up to 12 findings. OpenCheck turns the 3D view to each in turn, as for a BCF export, and puts your view back afterwards. Each element is in its model's colour. At an angle, as a plan from the top, or from one side |
 | `view_picture` | A picture of the 3D view as you see it now, e.g. "what am I looking at?" |
 
 Each picture is also saved as a PNG next to the project file

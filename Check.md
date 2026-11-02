@@ -106,7 +106,7 @@ many findings pass the filters.
 
 ### Looking at a finding
 
-1. Click a finding. Its two elements are shown in orange and blue, the rest
+1. Click a finding. Its two elements are shown in their models' colours, the rest
    of the model is ghosted, and the finding opens in a window.
 2. Step through with *Next finding* and *Previous finding*.
 3. Decide: **Accept** (a real problem that must be handled) or **Reject**

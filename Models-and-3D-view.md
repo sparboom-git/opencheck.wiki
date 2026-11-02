@@ -40,6 +40,7 @@ disciplines from it.
 | On the card | What it does |
 |---|---|
 | Eye | Hide or show the whole model |
+| Colour dot | The model's colour: its name in the model tree, its elements in clashes, and its discipline in the results. Click to choose another; it is kept in the project |
 | Discipline drop-down | Set the discipline |
 | `rev … · … · … elements` | Revision in the project, date and number of elements; hover for when it was last updated |
 | ↻ / *Update model…* | Load a newer version of the same IFC file. The checks run again, and issues whose clashes are gone are marked **Solved by update** instead of being deleted (desktop only) |
@@ -84,7 +85,7 @@ toolbar button *Properties of the selected element*.
 | H | Hide selection |
 | Shift+H | Show everything |
 | I | Isolate selection |
-| X | X-ray (with a finding shown: ghost the rest of the model around it) |
+| X | X-ray (with findings shown: ghost the rest of the model around them, or show it again) |
 | C | Section just above the selection |
 | P | Parallel view: no perspective |
 | M | Laser measure |
@@ -108,7 +109,7 @@ The toolbar sits in the 3D view. From left to right:
 | Isolate | *Isolate selection (I)* |
 | Eye with a line | *Hide selection (H)* |
 | Eye | *Show everything (Shift+H)* |
-| X-ray | *X-ray (X)*: everything see-through. With a finding shown it ghosts the rest of the model around the clash |
+| X-ray | *X-ray (X)*: everything see-through. With findings shown, a click gives a choice for the rest of the model: *Shown*, *Ghosted* (faint and grey) or *Hidden* (only the findings' elements are drawn). Pictures for issues and exports are always ghosted |
 | Scissors | *Section: cut just above the selected object (C)* |
 | Ruler | *Measure (M)* |
 | Half square | *Show spaces*: show or hide the rooms (`IfcSpace`) |
@@ -156,6 +157,14 @@ at. The colour is the category (C3 red, C2 orange, C1 grey); a tick or a flag
 means decided or in an issue. Hover for the clash, click to open it in a
 window with the same actions as in the Check tab. Right-click the button to
 choose which clashes (the Check tab's filters) and the distance.
+*Only the ticked findings* shows markers only for the findings ticked in the
+Check tab's list, at any distance. Ctrl+click (or Shift+click) markers to
+pick several clashes: they get a crosshair, and *n picked in 3D* in the
+finding window and under the Check tab's list accepts, rejects or makes one
+issue of them all at once. The ticks in the list stay as they are, so the
+clashes you look at stay in view; decided ones show it on their marker. A
+plain click on a marker opens that one clash and starts the picks over;
+clicking an element shows its properties.
 
 ### Right-click in the 3D view
 

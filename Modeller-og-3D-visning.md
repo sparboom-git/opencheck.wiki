@@ -38,6 +38,7 @@ ansvarlige fag herfra.
 | På kortet | Funktion |
 |---|---|
 | Øje | Skjul eller vis hele modellen |
+| Farveprik | Modellens farve: navnet i modeltræet, elementerne i kollisioner og faget i resultaterne. Klik for at vælge en anden. Farven gemmes i projektet |
 | Rulleliste med fag | Angiv faget |
 | `rev … · … · … elements` | Revision i projektet, dato og antal elementer. Hold musen over for at se, hvornår modellen sidst blev opdateret |
 | ↻ / *Update model…* | Indlæs en nyere version af samme IFC-fil. Kontrollerne køres igen, og issues, hvis kollisioner er forsvundet, bliver markeret **Solved by update** i stedet for at blive slettet (kun desktop) |
@@ -82,7 +83,7 @@ element* på værktøjslinjen.
 | H | Skjul det valgte |
 | Shift+H | Vis alt |
 | I | Isolér det valgte |
-| X | X-ray (med et fund vist: gør resten af modellen omkring det gennemsigtig) |
+| X | X-ray (med fund vist: gør resten af modellen omkring dem gennemsigtig, eller vis den igen) |
 | C | Snit lige over det valgte |
 | P | Parallelvisning uden perspektiv |
 | M | Lasermåling |
@@ -105,7 +106,7 @@ Værktøjslinjen ligger i 3D-visningen. Fra venstre mod højre:
 | Isolér | *Isolate selection (I)* |
 | Øje med streg | *Hide selection (H)* |
 | Øje | *Show everything (Shift+H)* |
-| X-ray | *X-ray (X)*: Alt bliver gennemsigtigt. Med et fund vist gøres resten af modellen omkring kollisionen gennemsigtig |
+| X-ray | *X-ray (X)*: Alt bliver gennemsigtigt. Med fund vist giver et klik et valg for resten af modellen: *Shown* (vist), *Ghosted* (svag og grå) eller *Hidden* (kun fundenes elementer tegnes). Billeder til issues og eksport er altid med gennemsigtig rest |
 | Saks | *Section: cut just above the selected object (C)* |
 | Lineal | *Measure (M)* |
 | Halv firkant | *Show spaces*: vis eller skjul rummene (`IfcSpace`) |
@@ -155,7 +156,15 @@ flueben eller et flag betyder, at kollisionen er afgjort eller ligger i et
 issue. Hold musen over for at se kollisionen, og klik for at åbne den i et
 vindue med de samme handlinger som under fanen Check. Højreklik på knappen
 for at vælge, hvilke kollisioner der vises (filtrene fra fanen Check), og
-afstanden.
+afstanden. *Only the ticked findings* viser kun markører for de fund, der er
+sat flueben ved i listen under fanen Check, uanset afstand. Ctrl+klik (eller
+Shift+klik) på markører vælger flere kollisioner: de får et sigtekorn, og
+*n picked in 3D* i fundvinduet og under listen på fanen Check accepterer,
+afviser eller samler dem i ét issue på én gang. Fluebenene i listen bliver,
+som de er, så de kollisioner, man ser på, bliver i visningen, og afgjorte
+kollisioner vises på deres markør. Et almindeligt klik på en markør åbner den
+ene kollision og starter valget forfra. Et klik på et element viser dets
+egenskaber.
 
 ### Højreklik i 3D-visningen
 

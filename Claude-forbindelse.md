@@ -118,7 +118,7 @@ selv; man skal bare spørge med almindelige ord.
 
 | Værktøj | Det får Claude |
 |---|---|
-| `finding_pictures` | Billeder af op til 12 fund. OpenCheck drejer 3D-visningen hen til hvert fund på skift, som ved BCF-eksport, og sætter ens egen visning tilbage bagefter. Første element er orange, andet blåt. Skråt, som plan oppefra eller fra en side |
+| `finding_pictures` | Billeder af op til 12 fund. OpenCheck drejer 3D-visningen hen til hvert fund på skift, som ved BCF-eksport, og sætter ens egen visning tilbage bagefter. Hvert element har sin models farve. Skråt, som plan oppefra eller fra en side |
 | `view_picture` | Et billede af 3D-visningen, som man ser den nu, f.eks. "hvad kigger jeg på?" |
 
 Hvert billede gemmes også som PNG ved siden af projektfilen

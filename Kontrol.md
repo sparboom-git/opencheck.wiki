@@ -106,7 +106,7 @@ fund der passerer filtrene.
 
 ### Gennemgå et fund
 
-1. Klik på et fund. De to elementer vises i orange og blå, resten af
+1. Klik på et fund. De to elementer vises i deres modellers farver, resten af
    modellen bliver gennemsigtig, og fundet åbnes i et vindue.
 2. Gå videre med *Next finding* og *Previous finding*.
 3. Afgør fundet: **Accept** (et rigtigt problem, der skal håndteres) eller
