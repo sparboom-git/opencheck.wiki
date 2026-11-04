@@ -227,18 +227,18 @@ dimensioner, etage osv.
    *Information level*. Modeller uden eget niveau følger projektet.
 4. Kør kontrollen.
 
-Resultaterne viser **Information: fill rate per building part** og **Missing
-information per discipline** med hvert element og det, der mangler.
+Resultaterne viser **Information: fill rate per building part** pr.
+IFC-fil med andelen af krævede værdier, der er udfyldt, for hver bygningsdel
+og egenskab, og **Missing information per discipline** med hvert element og
+det, der mangler.
 
 Den samme information kan ligge forskellige steder i forskellige projekter
 (en egenskab, en klassifikation, typenavnet osv.). **Where to look…** på
-kortet åbner et vindue, hvor kilderne til hver oplysning vælges, for alle
-bygningsdele eller for én. *Apply* bruger dem fra næste kontrol, og *Back to
-standard* går tilbage til de indbyggede kilder. *Scan the models* viser de
-egenskaber, elementerne faktisk har, og *+* tilføjer en af dem som kilde.
-Vinduet kan minimeres til en bjælke, mens modellen ses. Se
-[information-requirements.md](https://github.com/sparboom-git/opencheck/blob/main/docs/information-requirements.md)
-(på engelsk).
+kortet åbner et vindue, hvor kilderne til hver egenskab vælges, for alle
+bygningsdele eller for én, hvor det kan accepteres, at en egenskab ikke er i
+modellerne, og hvor det ses, hvor den blev fundet. *Apply* bruger valgene
+fra næste kontrol. Den fulde vejledning med resultater, redigeringsvinduet
+og rapportblokken står under [Informationskrav (LOD)](Informationskrav-LOD).
 
 ## IDS
 

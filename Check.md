@@ -226,17 +226,18 @@ dimensions, storey and so on.
    *Information level*. Models without their own level follow the project.
 4. Run the check.
 
-The results show **Information: fill rate per building part** and **Missing
-information per discipline**, with each element and what it is missing.
+The results show **Information: fill rate per building part**, per IFC
+file, with the share of required values filled in for each part and item,
+and **Missing information per discipline** with each element and what it is
+missing.
 
 The same information can sit in different places in different projects
 (a property, a classification, the type name, …). **Where to look…** on the
 card opens a window where you choose the sources of each item, for all
-building parts or for one. *Apply* uses them from the next check on; *Back to
-standard* returns to the built-in sources. *Scan the models* lists the
-properties the elements actually have, and *+* adds one as a source. The
-window can be minimised to a bar while you look at the model. See
-[information-requirements.md](https://github.com/sparboom-git/opencheck/blob/main/docs/information-requirements.md).
+building parts or for one, accept that an item is not in the models, and
+see where it was found. *Apply* uses the choices from the next check on.
+The full guide, with the results, the editor and the report block, is on
+[Information requirements (LOD)](Information-requirements-LOD).
 
 ## IDS
 

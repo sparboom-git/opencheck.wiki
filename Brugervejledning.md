@@ -38,7 +38,8 @@ En typisk modelkontrol forløber sådan:
 2. **Afgræns området (valgfrit).** Brug *Edit view* nederst i modellisten,
    hvis du kun har ansvaret for en del af bygningen.
 3. **Angiv informationsniveauet.** Brug *File → Project information level*,
-   hvis informationskravene skal kontrolleres (LOD 200, 300 eller 325 DK).
+   hvis informationskravene skal kontrolleres (LOD 200, 300 eller 325 DK),
+   se [Informationskrav (LOD)](Informationskrav-LOD).
 4. **Tilføj regelsæt, og kør dem.** Under fanen Check: *Add*, vælg
    regelsættene, *Run check*.
 5. **Gennemgå resultaterne.** Vælg Accept for rigtige problemer og Reject for
@@ -50,13 +51,14 @@ En typisk modelkontrol forløber sådan:
    til at skrive resultatet ned med billeder.
 8. **Del issues.** Som BCF-fil, som Excel-projektmappe eller direkte til
    Dalux med BCF Live.
-9. **Skriv rapporten.** Under fanen Report: *Create report*, udfyld
-   blokkene, *Issue revision…* og *Export PDF…* eller *Export Word…*.
+9. **Skriv rapporten.** Under fanen Report: *Create report* for fasen,
+   udfyld blokkene, *Issue revision…* og *Export PDF…* eller *Export
+   Word…*.
 10. **Gem projektet.** *File → Save* gemmer én `.opencheck`-fil med det hele.
 
 Når der kommer nye modelversioner, opdateres hver model (*Update model…* på
 dens kort), kontrollen køres igen, og i rapporten bruges *Update data → new
-revision*.
+version*.
 
 ## Desktop og browser
 

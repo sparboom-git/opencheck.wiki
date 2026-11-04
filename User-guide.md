@@ -36,7 +36,8 @@ A typical model check runs like this:
 2. **Limit the area (optional).** *Edit view* at the bottom of the model
    list, if you are only responsible for part of the building.
 3. **Set the information level.** *File → Project information level*, if you
-   check information requirements (LOD 200, 300 or 325 DK).
+   check information requirements (LOD 200, 300 or 325 DK); see
+   [Information requirements (LOD)](Information-requirements-LOD).
 4. **Add rulesets and run them.** In the Check tab: *Add*, choose the
    rulesets, *Run check*.
 5. **Go through the results.** Accept real problems, reject the rest. Use
@@ -48,14 +49,15 @@ A typical model check runs like this:
    result with pictures.
 8. **Share the issues.** As a BCF file, as an Excel workbook, or directly to
    Dalux with BCF Live.
-9. **Write the report.** In the Report tab: *Create report*, fill in the
-   blocks, *Issue revision…* and *Export PDF…* or *Export Word…*.
+9. **Write the report.** In the Report tab: *Create report* for the phase,
+   fill in the blocks, *Issue revision…* and *Export PDF…* or *Export
+   Word…*.
 10. **Save the project.** *File → Save* writes one `.opencheck` file with
     everything above.
 
 When new model versions arrive: update each model (*Update model…* on its
 card), run the check again, and in the report use *Update data → new
-revision*.
+version*.
 
 ## Desktop and browser
 
