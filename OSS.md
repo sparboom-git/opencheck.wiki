@@ -14,6 +14,16 @@ program til modelkontrol, der klarer de daglige kontroller godt, som kan
 tilpasses ens egen måde at arbejde på, og hvor man kan se og ændre, hvordan
 hver regel virker.
 
+### Kan jeg stole på resultaterne?
+
+Ikke uden selv at efterprøve dem. OpenCheck er under udvikling og er endnu
+ikke klar til produktion, og ingen kontrol er fuldstændig: Programmet kan
+overse kollisioner og andre fejl, og en kontrol uden fund viser ikke, at
+modellerne er fejlfri. Den, der bruger OpenCheck, har ansvaret for at
+efterprøve resultaterne og for de beslutninger, der træffes på grundlag af
+dem. Programmet leveres uden garanti, og forfattere og bidragydere hæfter
+ikke for tab eller skade som følge af brugen. Se [Ansvar](Oversigt#ansvar).
+
 ### Bliver mine modeller uploadet nogen steder?
 
 Nej. Desktopprogrammet læser filerne på din computer. Browserversionen åbner

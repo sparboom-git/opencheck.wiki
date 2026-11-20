@@ -12,6 +12,16 @@ Not yet, and it may never cover everything. The aim is a model checker that
 does the everyday checks well, that you can adapt to your own way of working,
 and where you can see and change how every rule works.
 
+### Can I rely on the results?
+
+Not on their own. OpenCheck is under development and not yet ready for
+production use, and no check is complete: it can miss clashes and other
+errors, and a check without findings does not show that the models are free
+of errors. Whoever uses OpenCheck is responsible for verifying the results
+and for the decisions made from them. OpenCheck comes without warranty, and
+the authors and contributors are not liable for loss or damage arising from
+its use. See the [Disclaimer](Overview#disclaimer).
+
 ### Are my models uploaded anywhere?
 
 No. The desktop program reads the files on your computer. The browser

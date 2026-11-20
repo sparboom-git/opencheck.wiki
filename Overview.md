@@ -46,8 +46,31 @@ feature in detail.
 
 ## Status
 
-OpenCheck is early but usable. Expect rough edges, and please tell us about
-them: every bug report makes it better. See [[How to help]].
+OpenCheck is under development and is not yet ready for production use. It
+can be used, but expect bugs, unfinished parts and changes between versions.
+Please tell us about them: every bug report makes it better. See
+[[How to help]].
+
+## Disclaimer
+
+OpenCheck is an aid to model checking. It does not replace the checking, the
+quality assurance and the professional judgement a project requires.
+
+- No check is complete. OpenCheck can miss clashes, missing information and
+  other errors in a model, and it can report things that are not errors. A
+  check without findings does not show that the models are free of errors.
+- The results depend on what goes in: the IFC files as they were exported,
+  how OpenCheck reads their geometry and properties, and the rulesets,
+  tolerances and exceptions chosen.
+- The use is the user's responsibility. Whoever uses OpenCheck is responsible
+  for how it is used, for verifying its results and for every decision made
+  from them. That holds for the reports, issues and BCF files it writes as
+  well.
+- OpenCheck is provided "as is", without warranty of any kind. To the extent
+  the law allows, the authors and contributors are not liable for any loss
+  or damage arising from its use, including errors a check did not find. The
+  terms that apply are those of the licences: the MIT licence, and sections
+  7 and 8 of the Apache License 2.0.
 
 ## License
 

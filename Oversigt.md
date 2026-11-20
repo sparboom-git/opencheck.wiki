@@ -44,9 +44,31 @@ bruges og sættes op. Alle funktioner er beskrevet i
 
 ## Status
 
-OpenCheck er tidligt i udviklingen, men kan bruges. Der vil være fejl og
-ting, der ikke er færdige. Meld dem gerne, for hver fejlmelding gør
-programmet bedre. Se [Sådan hjælper du](Bidrag).
+OpenCheck er under udvikling og er endnu ikke klar til produktion.
+Programmet kan bruges, men der vil være fejl og ting, der ikke er færdige,
+og funktioner kan ændre sig mellem versionerne. Meld dem gerne, for hver
+fejlmelding gør programmet bedre. Se [Sådan hjælper du](Bidrag).
+
+## Ansvar
+
+OpenCheck er et hjælpemiddel til modelkontrol. Det erstatter ikke den
+kontrol, kvalitetssikring og faglige vurdering, som et projekt kræver.
+
+- Ingen kontrol er fuldstændig. OpenCheck kan overse kollisioner, manglende
+  information og andre fejl i en model, og det kan melde forhold, som ikke
+  er fejl. En kontrol uden fund viser ikke, at modellerne er fejlfri.
+- Resultatet afhænger af grundlaget: IFC-filerne, som de er eksporteret,
+  programmets læsning af geometri og egenskaber samt de valgte regelsæt,
+  tolerancer og undtagelser.
+- Ansvaret for brugen ligger hos brugeren. Den, der bruger OpenCheck, har
+  ansvaret for, hvordan programmet bruges, for at efterprøve resultaterne og
+  for de beslutninger, der træffes på grundlag af dem. Det gælder også
+  rapporter, issues og BCF-filer fra programmet.
+- Programmet stilles til rådighed, som det er, uden nogen form for garanti.
+  I det omfang loven tillader det, hæfter forfattere og bidragydere ikke for
+  tab eller skade som følge af brugen, herunder fejl, som en kontrol ikke
+  har fundet. De gældende vilkår er licensernes: MIT-licensen og punkt 7 og
+  8 i Apache License 2.0.
 
 ## Licens
 

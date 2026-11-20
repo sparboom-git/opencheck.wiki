@@ -12,6 +12,13 @@ Open source-program til modelkontrol af IFC-filer.
 | [FAQ](FAQ) | [Ofte stillede spørgsmål](OSS) |
 | [Architecture, security and privacy](Architecture) | [Arkitektur, sikkerhed og fortrolighed](Arkitektur) |
 
+OpenCheck is under development and not yet ready for production use. It
+comes without warranty, and the use of it is the user's own responsibility:
+see the [Disclaimer](Overview#disclaimer).<br>
+OpenCheck er under udvikling og er endnu ikke klar til produktion.
+Programmet leveres uden garanti, og ansvaret for brugen ligger hos
+brugeren: se [Ansvar](Oversigt#ansvar).
+
 **Try it now / Prøv det nu:** <https://sparboom-git.github.io/opencheck/>
 
 **Download:** [Releases](https://github.com/sparboom-git/opencheck/releases)
