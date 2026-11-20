@@ -28,7 +28,9 @@ A new project has no rulesets.
 | *Export LOD requirements as IDS…* | The built-in information requirements at the project's level as an IDS 1.0 file for other tools |
 
 The rulesets are saved with the project. Rulesets marked **WIP** are work in
-progress; use their results with care.
+progress; use their results with care. They are offered only with *Use
+features under development* on in *File → Settings… → WIP*; see
+[Settings and project files](Settings-and-project-files).
 
 ## The ruleset card
 
@@ -39,6 +41,7 @@ Each added ruleset has a card:
 | Tick box | Switch the ruleset on or off. Unticked rulesets do not run, but their decisions and issues are kept |
 | *Runs on* | *All models*, or only the models you tick |
 | *Level* | Only on information rulesets: the project's LOD level (see below) |
+| *Classification* | Only on *Information: LOD DK*, with WIP on: also check the classification codes themselves against the classification system chosen next to the tick (see below) |
 | *Where to look…* | Only on information rulesets: where each item of information is read from |
 | *Leave out…* | Leave elements out of the check (see below). The number of active rows is shown in brackets |
 | *… rules* | Unfold to see the rules with their severity and a short summary |
@@ -230,6 +233,16 @@ The results show **Information: fill rate per building part**, per IFC
 file, with the share of required values filled in for each part and item,
 and **Missing information per discipline** with each element and what it is
 missing.
+
+With WIP on, the tick **Classification** on the card also checks the codes
+themselves against a classification system in a named edition, for now
+BIMTypeCode 2022 DK: that the code is in the list, that the type id begins
+with it and that it fits the element, e.g. no pipe code on a wall. The
+classification code and the type id are then read only where that system
+keeps them, so a CCS or CCI code alone no longer counts. The results get
+**Classification: BIMTypeCode 2022 DK** and **Wrong classification per
+discipline** between the two other parts. See
+[Classification codes](Information-requirements-LOD#classification-codes-wip).
 
 The same information can sit in different places in different projects
 (a property, a classification, the type name, …). **Where to look…** on the

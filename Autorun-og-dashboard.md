@@ -24,7 +24,7 @@ kørsel, pr. fagpar. Kun i desktopprogrammet.
 |---|---|
 | *Project name* | Vises i dashboardet |
 | *IFC files* | De filer, der kontrolleres, med én række pr. fil med fag og sti. *Browse…* peger en række på en anden fil, *Add IFC file…* tilføjer flere, og *Use the project's models* starter listen forfra med de modeller, der er indlæst nu. En sti uden fil vises med rødt |
-| *Checks* | Projektets regelsæt, der skal køres. Deres indstillinger, LOD-niveauet og IDS-filerne kopieres, når der gemmes. Gem igen efter ændringer. De visuelle kontroller med *Run with autorun* køres også |
+| *Checks* | Projektets regelsæt, der skal køres. Deres indstillinger, LOD-niveauet, klassifikationssystemet og IDS-filerne kopieres, når der gemmes. Gem igen efter ændringer. De visuelle kontroller med *Run with autorun* køres også |
 | *Output folder* | Historik, `dashboard.html`, `autorun.log` og låsefilen lægges her. På et netværksdrev kan alle åbne dashboardet |
 | *When* | *Every day* eller *Every week on* en ugedag, på et klokkeslæt (TT:MM) |
 | *Program* | Kommandolinjeprogrammet `opencheck.exe`, som opgaven starter |

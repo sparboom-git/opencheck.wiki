@@ -21,7 +21,7 @@ OpenCheck is written in Rust as one Cargo workspace with three crates:
 
 | Crate | What it is |
 |---|---|
-| `opencheck-core` | A library with no user interface: IFC loading, the element and property model, the federation, rulesets and the check engine, visual checks, triage, information requirements and IDS, BCF data and files, the project file, autorun runs and the dashboard |
+| `opencheck-core` | A library with no user interface: IFC loading, the element and property model, the federation, rulesets and the check engine, visual checks, triage, information requirements, classification systems and IDS, BCF data and files, the project file, autorun runs and the dashboard |
 | `opencheck-app` | The program you run: the 3D viewer and every panel and dialog, on the desktop and compiled to WebAssembly for the browser |
 | `opencheck-cli` | `opencheck.exe`: inspects models and runs checks from the command line, runs autorun on a schedule, and is the MCP server Claude Desktop starts |
 
@@ -145,7 +145,8 @@ connection) are compiled out of the browser build.
 
 `opencheck` has subcommands for inspecting a model (`info`, `tree`,
 `props`), running checks (`check`, with rulesets, levels and IDS files),
-listing and exporting the built-in standards (`rulesets`, `export-ids`), and
+listing and exporting the built-in standards (`rulesets`, `classifications`,
+`export-ids`), and
 two that run unattended:
 
 - **`autorun <config>`** reads an `autorun.json` written by the app, takes a

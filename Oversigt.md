@@ -31,7 +31,8 @@ det, bygget af folk, der selv laver modelkontrol.
 - Regelsæt for kollisioner, frirum og dubletter, egne regelsæt og
   scriptregler, som en sprogmodel kan skrive.
 - Informationskrav efter den danske bygningsdelsspecifikation (LOD 200, 300
-  og 325 DK) og IDS 1.0.
+  og 325 DK) og IDS 1.0. En kontrol af klassifikationskoderne mod
+  BIMTypeCode 2022 DK er under udvikling (WIP).
 - Issues med kritikalitet C1-C3, eksport til BCF 2.1, en illustreret rapport
   på dansk og BCF Live til Dalux.
 - **Autorun**: Planlagte kontroller uden at åbne programmet, med historik og
@@ -51,3 +52,6 @@ programmet bedre. Se [Sådan hjælper du](Bidrag).
 
 MIT eller Apache-2.0 efter eget valg. Programmet er gratis, også til
 kommerciel brug.
+
+Listen over koder i BIMTypeCode 2022 DK, udgivet af BIM7AA, indgår uændret
+under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/).

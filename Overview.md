@@ -33,7 +33,8 @@ built by people who do model checking themselves.
 - Rulesets for clashes, clearances, free zones and duplicates, your own
   rulesets, and script rules written by a language model.
 - Information requirements after the Danish building part specification
-  (LOD 200, 300 and 325 DK) and IDS 1.0.
+  (LOD 200, 300 and 325 DK) and IDS 1.0. A check of the classification
+  codes against BIMTypeCode 2022 DK is under development (WIP).
 - Issues with criticality C1-C3, BCF 2.1 export, an illustrated report in
   Danish and BCF Live with Dalux.
 - **Autorun**: scheduled checks without opening the app, with a history and a
@@ -51,3 +52,6 @@ them: every bug report makes it better. See [[How to help]].
 ## License
 
 MIT or Apache-2.0, at your option. Free to use, also commercially.
+
+The list of codes of BIMTypeCode 2022 DK, by BIM7AA, is included unchanged
+under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/).

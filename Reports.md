@@ -47,7 +47,7 @@ the preview) to edit it.
 | *Afsnit: Egenskaber* | Issues about missing information |
 | *Afsnit: Geometri* | Issues about duplicates and clearances |
 | *Afsnit: Kollisioner* | Issues about clashes |
-| *Afsnit: Informationsniveau* | The [information checks (LOD)](Information-requirements-LOD): how they were done and the fill rates per IFC file and building part |
+| *Afsnit: Informationsniveau* | The [information checks (LOD)](Information-requirements-LOD): how they were done and the fill rates per IFC file and building part; with the classification codes checked, also a card on the codes |
 | *Afsnit: Visuelle kontroller* | The [documented checks](Documented-checks) |
 | *Issues* | Issues chosen by filter only |
 

@@ -21,6 +21,7 @@ The settings are kept for your user on this computer
 | | *Use the standard template* | Go back to the built-in one |
 | | *Save standard template…* | Save the built-in template to change in Word |
 | | *Fields a template can use* | The list of `{{…}}` fields |
+| *WIP* | *Use features under development* | Offers the features that are still being developed: the clearance rulesets under *Work in progress*, the check of classification codes on *Information: LOD DK*, the visual checks of dimensions in pipe and duct systems and of the fall of drain pipes, and Revit files. Off until you switch it on. They can be incomplete and give wrong results. Switching it off takes nothing out of a project |
 
 A template file that is no longer there is shown in red; choose another.
 In the browser version the standard templates are always used.
@@ -62,7 +63,8 @@ drop an `.opencheck` file on the window.
 The file is a ZIP archive with:
 
 - the IFC files, byte for byte as imported;
-- the rulesets, IDS files and adapted information requirements;
+- the rulesets, IDS files, adapted information requirements and the
+  classification system chosen;
 - the decisions on findings, suggested categories and pre-sorting;
 - the working area and the view;
 - the visual checks and the documented checks with their pictures;

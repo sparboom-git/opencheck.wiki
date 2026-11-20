@@ -21,6 +21,7 @@ Indstillingerne gemmes for din bruger på denne computer
 | | *Use the standard template* | Gå tilbage til den indbyggede |
 | | *Save standard template…* | Gem den indbyggede skabelon, så den kan rettes i Word |
 | | *Fields a template can use* | Listen over `{{…}}`-felter |
+| *WIP* | *Use features under development* | Tilbyder de funktioner, der stadig er under udvikling: regelsættene under *Work in progress* (afstande), kontrollen af klassifikationskoder på *Information: LOD DK*, de visuelle kontroller af dimensioner i rør- og kanalsystemer og af fald på afløbsrør samt Revit-filer. Slået fra, indtil man selv slår det til. Funktionerne kan være ufuldstændige og give forkerte resultater. Slås det fra igen, fjernes intet fra et projekt |
 
 En skabelonfil, der ikke findes længere, vises med rødt. Vælg en anden.
 Browserversionen bruger altid standardskabelonerne.
@@ -64,7 +65,8 @@ tilbage. Valget huskes.
 Filen er et ZIP-arkiv med:
 
 - IFC-filerne, byte for byte som de blev indlæst;
-- regelsæt, IDS-filer og tilpassede informationskrav;
+- regelsæt, IDS-filer, tilpassede informationskrav og det valgte
+  klassifikationssystem;
 - beslutninger om fund, foreslåede kategorier og forsortering;
 - arbejdsområdet og visningen;
 - de visuelle kontroller og de dokumenterede kontroller med billeder;

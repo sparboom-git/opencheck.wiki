@@ -56,7 +56,9 @@ requirements.
 
 ## Reading the results
 
-The results panel of the ruleset has two parts.
+The results panel of the ruleset has two parts. With the classification
+codes checked there are two more between them; see
+[Classification codes](#classification-codes-wip).
 
 **Information: fill rate per building part** is the overview, split per IFC
 file:
@@ -83,6 +85,100 @@ something, by discipline and building part, with the items it is missing.
 These are findings like any other: accept or reject them, select them in
 3D, and *Add to issues* makes an issue that names the missing items.
 
+## Classification codes (WIP)
+
+The check above says whether a classification code is *there*. Whether the
+code itself is right is a check of its own, switched on with the tick
+**Classification** on the ruleset card. It is under development: the tick is
+offered with *Use features under development* on in
+*File → Settings… → WIP*, and it stays on a project that already uses it.
+
+1. Tick *Classification* on the card of *Information: LOD DK*.
+2. Choose the classification system in the list next to the tick. System
+   and edition are one choice, so it is never in doubt which list the codes
+   were checked against. Hover over the choice for the edition, the
+   publisher, the licence and the source.
+3. *Run check*. The choice is saved with the project.
+
+OpenCheck ships one system:
+
+| System | Edition | Publisher | Licence |
+|---|---|---|---|
+| BIMTypeCode 2022 DK | 2. udgave, 2023-06-30 | [BIM7AA](https://github.com/bimtypecode/bimtypecode) | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) |
+
+The list of codes is the publisher's own and is included unchanged;
+`BIMTypeCode-NOTICE.txt` comes with the download. Other systems, such as CCS
+and CCI, are not included yet.
+
+### What is checked in a code
+
+Every element the information rule checks is looked at, except spaces,
+zones, openings, virtual elements, annotations and grids, which carry no
+type code:
+
+- **The code is one of the list's codes** at the level elements carry, the
+  third: `571` is a code, `57` is a group and `570` is neither. Codes the
+  list marks *FRI* are reserved for later editions and count as not in use.
+  Texts such as `N/A` are not codes.
+- **The type id begins with the code**, when the element has a type id:
+  `BIMTypeID` 224019 for the code 224.
+- **The code fits the element's IFC class**, e.g. no pipe code on a wall and
+  no wall code on a duct.
+
+Which IFC classes a code belongs on is not in the list. That judgement is
+OpenCheck's own; it is kept wide, so only a clear mismatch is reported, and
+it is still being tuned. An `IfcBuildingElementProxy` is never judged on it.
+
+### Where the code is read
+
+Models often carry codes of several systems side by side: a wall with a
+`CCSClassCode`, a `CCIClassCode` and a `BIMTypeCode`. Without a system
+chosen, *Klassifikationskode* is there when any of them is. With a system
+chosen, *Klassifikationskode* and *Type (-kode/-ID)* are read only where
+that system keeps them:
+
+| Item | Read from, with BIMTypeCode 2022 DK |
+|---|---|
+| *Klassifikationskode* | The property `BIMTypeCode` (or `BIM7AATypeCode`, as the edition before called it), otherwise a classification reference of BIMTypeCode, BIM7AA or Uniformat. Revit writes its *Assembly Code*, where the code is usually kept, as a reference to "Uniformat" |
+| *Type (-kode/-ID)* | The property `BIMTypeID` (or `BIM7AATypeID`) |
+
+A wall with a CCS code alone then lacks its classification code: its fill
+rate falls and the wall is listed under *Missing information per
+discipline*. The code that counts as there is the same code that is checked
+against the list. *Where to look…* shows these sources as the standard's and
+can change them, e.g. when a project keeps the type code in a property of
+its own; the code check reads the code from the same place. Untick
+*Classification* and a code of any system counts again.
+
+### The results
+
+The fill rates and the missing information read as described above. Between
+them the results show two more parts.
+
+**Classification: BIMTypeCode 2022 DK** is the overview, with the edition,
+publisher and licence under the heading and a row per IFC file:
+
+- the number of elements with a code, the share of those codes that are in
+  order, and a bar. Hover over the percentage for the numbers;
+- unfolded, *Codes read from* with the places the codes were found, and a
+  line per kind of problem with the number of elements. A click on a line
+  shows those elements in 3D;
+- *… elements without a code of the system*. They are counted, not
+  reported: that a code is missing is already in the fill rates.
+
+| Line | Meaning |
+|---|---|
+| *570 · not in the list* | The code is not in the list. The finding names the group the code seems to belong to and that group's codes |
+| *57 Ventilation · a group, not a code* | A main group or group; elements carry a code of the third level |
+| *011 · not in use* | The list marks the code *FRI*, reserved for later editions |
+| *224 · the type id begins differently* | The element's type id does not begin with its code |
+| *591 Metalrør i bygninger · on Wall* | The code does not fit the element's IFC class |
+
+**Wrong classification per discipline** lists the elements, by discipline.
+They are findings of the kind *Classification*, like any other: accept or
+reject them, select them in 3D, and *Add to issues* makes an issue. The
+finding says what is wrong and where the code was read from.
+
 ## Adapting where items are found
 
 Projects keep the same information in different places. A classification
@@ -95,7 +191,7 @@ them. *Where to look…* on the ruleset card opens the editor:
 |---|---|
 | **Items** (left) | The items of the standard. A pencil marks items the project has changed; a tick marks items accepted as missing |
 | **Required at** | The building parts that need the item, with a column per level; the project's level is highlighted. Select a row to edit the sources for that part only; *All building parts* edits the item's own sources, which every part without its own uses |
-| **Sources** | Where the item is read from: a property (with an optional property set), an IFC attribute, the type name, a classification, a material, a system, the storey or the geometry. Names are matched exactly, ignoring case, spaces and underscores; tick *Pattern* to write a regular expression instead. Several sources are alternatives: the item is present when any of them has a value |
+| **Sources** | Where the item is read from: a property (with an optional property set), an IFC attribute, the type name, a classification (of any classification system, or of one you name), a material, a system, the storey or the geometry. Names are matched exactly, ignoring case, spaces and underscores; tick *Pattern* to write a regular expression instead. Several sources are alternatives: the item is present when any of them has a value |
 | **Accept that the models lack the item** | A tick above *Last check*, for the selected part or for all building parts. See below |
 | **Last check** | Where the item was found on how many elements in the last run |
 | **Elements** (right) | *List elements* shows the elements the item is checked on, missing ones first, with the count per model. Pick one, or the element selected in 3D, to see its property sets and attributes with values; the one the item was found in is marked. *+* next to a property adds it as a source. *Show in 3D* selects and frames the element |
@@ -146,7 +242,11 @@ information check of the last run it writes, in Danish:
   accepted items and, when there are any, a line on items read from the
   geometry (marked with a triangle);
 - the fill rates per IFC file and building part with every item, as bars
-  and percentages, accepted items in blue.
+  and percentages, accepted items in blue;
+- with the classification codes checked, a card after the fill rates: the
+  system with its edition, publisher and licence, how the codes were
+  checked, and per model the share of codes in order with the most frequent
+  problems.
 
 A revision freezes the checks as they were when it was made. Each check can
 be left out of the block by hand.
@@ -161,9 +261,21 @@ prints the fill rate per building part, the items with the most common
 places they were found, and the items accepted as missing. `export-ids`
 writes the standard as an IDS file; see [Check (rulesets)](Check#ids).
 
+```text
+opencheck classifications
+opencheck check ARK.ifc VVS.ifc --ruleset information-lod-dk.toml --classification bimtypecode-2022-dk
+```
+
+The first lists the classification systems with their editions. The second
+also checks the codes against one, and prints the codes in order and the
+problems per model.
+
 ## Tips
 
 - Set the level before the first run; the rates change with it.
+- Choose the classification system before reading the rate of
+  *Klassifikationskode*: with a system chosen, codes of other systems no
+  longer count.
 - Look at *Last check* before adding sources: an item found on 0 of 243
   elements usually means a property with another name, not missing data.
 - Accept, rather than ignore, what the project has agreed to leave out, so

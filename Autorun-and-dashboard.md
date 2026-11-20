@@ -24,7 +24,7 @@ disciplines. Desktop only.
 |---|---|
 | *Project name* | Shown in the dashboard |
 | *IFC files* | The files to check, one row each with its discipline and the path it is read from. *Browse…* points a row at another file, *Add IFC file…* adds more, *Use the project's models* starts the list over with the models loaded now. A path with no file behind it is shown in red |
-| *Checks* | The project's rulesets to run. Their settings, the LOD level and the IDS files are copied when you save; save again after changing them. The visual checks with *Run with autorun* run too |
+| *Checks* | The project's rulesets to run. Their settings, the LOD level, the classification system and the IDS files are copied when you save; save again after changing them. The visual checks with *Run with autorun* run too |
 | *Output folder* | History, `dashboard.html`, `autorun.log` and the lock file go here. On a network drive, everyone can open the dashboard |
 | *When* | *Every day* or *Every week on* a weekday, at a time (HH:MM) |
 | *Program* | The command line program `opencheck.exe` the task starts |

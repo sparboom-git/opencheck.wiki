@@ -28,7 +28,10 @@ Et nyt projekt har ingen regelsæt.
 | *Export LOD requirements as IDS…* | De indbyggede informationskrav på projektets niveau som IDS 1.0-fil til andre programmer |
 
 Regelsættene gemmes i projektet. Regelsæt mærket **WIP** er under
-udvikling, og resultaterne skal bruges med forsigtighed.
+udvikling, og resultaterne skal bruges med forsigtighed. De tilbydes kun,
+når *Use features under development* er slået til under
+*File → Settings… → WIP*, se
+[Indstillinger og projektfiler](Indstillinger-og-projektfiler).
 
 ## Regelsættets kort
 
@@ -39,6 +42,7 @@ Hvert tilføjet regelsæt har et kort:
 | Afkrydsningsfelt | Slå regelsættet til eller fra. Et fravalgt regelsæt køres ikke, men beslutninger og issues bevares |
 | *Runs on* | *All models* eller kun de modeller, der sættes flueben ved |
 | *Level* | Kun på informationsregelsæt: projektets LOD-niveau (se nedenfor) |
+| *Classification* | Kun på *Information: LOD DK*, med WIP slået til: kontrollér også selve klassifikationskoderne mod det klassifikationssystem, der vælges ved siden af fluebenet (se nedenfor) |
 | *Where to look…* | Kun på informationsregelsæt: hvor hver oplysning læses fra |
 | *Leave out…* | Udelad elementer af kontrollen (se nedenfor). Antallet af aktive rækker står i parentes |
 | *… rules* | Fold ud for at se reglerne med alvorlighed og en kort beskrivelse |
@@ -231,6 +235,16 @@ Resultaterne viser **Information: fill rate per building part** pr.
 IFC-fil med andelen af krævede værdier, der er udfyldt, for hver bygningsdel
 og egenskab, og **Missing information per discipline** med hvert element og
 det, der mangler.
+
+Med WIP slået til kan der sættes flueben ved **Classification** på kortet.
+Så kontrolleres også selve koderne mod et klassifikationssystem i en navngiven udgave, indtil
+videre BIMTypeCode 2022 DK: at koden findes i listen, at type-ID'et
+begynder med den, og at den passer til elementet, f.eks. ingen rørkode på
+en væg. Klassifikationskoden og type-ID'et læses så kun der, hvor systemet
+har dem, og en CCS- eller CCI-kode alene tæller ikke længere. Resultaterne
+får **Classification: BIMTypeCode 2022 DK** og **Wrong classification per
+discipline** mellem de to andre dele. Se
+[Klassifikationskoder](Informationskrav-LOD#klassifikationskoder-wip).
 
 Den samme information kan ligge forskellige steder i forskellige projekter
 (en egenskab, en klassifikation, typenavnet osv.). **Where to look…** på

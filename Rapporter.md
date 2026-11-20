@@ -48,7 +48,7 @@ i forhåndsvisningen) for at redigere den.
 | *Afsnit: Egenskaber* | Issues om manglende information |
 | *Afsnit: Geometri* | Issues om dubletter og afstande |
 | *Afsnit: Kollisioner* | Issues om kollisioner |
-| *Afsnit: Informationsniveau* | [Informationskontrollerne (LOD)](Informationskrav-LOD): hvordan de er foretaget, og udfyldningsgraderne pr. IFC-fil og bygningsdel |
+| *Afsnit: Informationsniveau* | [Informationskontrollerne (LOD)](Informationskrav-LOD): hvordan de er foretaget, og udfyldningsgraderne pr. IFC-fil og bygningsdel. Når klassifikationskoderne kontrolleres, også et kort om koderne |
 | *Afsnit: Visuelle kontroller* | De [dokumenterede kontroller](Dokumenterede-kontroller) |
 | *Issues* | Issues valgt alene ud fra filtre |
 
